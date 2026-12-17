@@ -1,0 +1,20 @@
+SOCCER TEAM REPORT
+
+#    Name                  Pos   Goals
+--------------------------------------
+10   Artem Kasich          MID       9
+1    Dimitrii Che          GK        0
+4    Adam Kowalski         DEF       2
+11   Max Georgiev          FWD      12
+3    Yura                  GK        0
+7    Oliwer                FWD      20
+
+TEAM STATS
+Players on team: 6
+Total goals: 43
+Average goals per player: 7.2
+Top scorer: Oliwer (20 goals)
+GK: 2
+DEF: 1
+MID: 1
+FWD: 2

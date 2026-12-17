@@ -1,0 +1,4 @@
+Artem Kasich,MID,10,9
+Dimitrii Che,GK,1,0
+Adam Kowalski,DEF,4,2
+Max Georgiev,FWD,11,12
